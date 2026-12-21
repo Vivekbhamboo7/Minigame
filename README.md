@@ -6,13 +6,14 @@ A small open-source browser game collection, starting with Snake. Built in publi
 
 Open `index.html` in any modern browser — no build step, no dependencies.
 
-- **Controls:** arrow keys or WASD; swipe on mobile
+- **Controls:** arrow keys or WASD; swipe on mobile; Space or P to pause
+- **Speed:** Slow, Normal or Fast
 - **Scoring:** 10 points per food; your best score is saved in the browser
 
 ## Roadmap
 
 - [ ] Add a second game (memory match)
-- [ ] Difficulty levels and speed settings
+- [x] Difficulty levels and speed settings
 - [ ] Sound effects with a mute toggle
 - [ ] High-score table
 - [ ] Automated tests for game logic
