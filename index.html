@@ -70,8 +70,7 @@ function togglePause() {
   paused = !paused;
   document.getElementById('pause').textContent = paused ? 'Resume' : 'Pause';
   if (paused) {
-    gameOver = true;
-    clearInterval(timer);
+       clearInterval(timer);
     ctx.fillStyle = 'rgba(0,0,0,0.6)';
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.fillStyle = '#fff';
